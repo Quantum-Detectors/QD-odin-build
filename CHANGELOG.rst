@@ -7,6 +7,17 @@ The format is based on `Keep a Changelog
 <https://keepachangelog.com/en/1.0.0/>`_, and this project adheres to `Semantic
 Versioning <https://semver.org/spec/v2.0.0.html>`_.
 
+
+0.8.9
+-----
+
+Fixed:
+
+- Install Odin control Python module v1.6.0 last as Odin data installs
+  v2.0.0 by default and was installing over the top of v1.6.0,
+  breaking compatibility with the Xspress detector module.
+
+
 0.8.8
 -----
 

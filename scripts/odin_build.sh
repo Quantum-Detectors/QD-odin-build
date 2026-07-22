@@ -385,10 +385,13 @@ then
     pip install --upgrade pip
 
     # Install dependencies
-    pip install "odin-control @ git+https://git@github.com/odin-detector/odin-control.git@1.6.0"
     pip install $odin_data_py_dir
     pip install $xspress_det_py_dir
     pip install "odinprocservcontrol @ git+https://git@github.com/DiamondLightSource/odinprocservcontrol.git@c37d08552b012efc3acacfeb892ba8e292467a6f"
+    # Odin data now pulls in Odin control v2.0.0 - force it back to v1.6.0
+    pip uninstall -y odin-control
+    pip install "odin-control @ git+https://git@github.com/odin-detector/odin-control.git@1.6.0"
+    pip list
 
     deactivate
 
