@@ -8,6 +8,14 @@ The format is based on `Keep a Changelog
 Versioning <https://semver.org/spec/v2.0.0.html>`_.
 
 
+0.9.0
+-----
+
+Changed:
+
+- Updated Xspress libraries to r599 (2026-08-03)
+
+
 0.8.9
 -----
 
