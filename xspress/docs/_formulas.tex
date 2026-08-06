@@ -1,0 +1,18 @@
+\documentclass{article}
+\usepackage{ifthen}
+\usepackage{epsfig}
+\usepackage[utf8]{inputenc}
+\usepackage{newunicodechar}
+  \newunicodechar{⁻}{${}^{-}$}% Superscript minus
+  \newunicodechar{²}{${}^{2}$}% Superscript two
+  \newunicodechar{³}{${}^{3}$}% Superscript three
+
+\pagestyle{empty}
+\begin{document}
+\[ \lambda_{all} = \mu_{all} e^{-\mu_{all}*\tau_{all}} \]
+\pagebreak
+
+\[ \lambda_{win} = \mu_{win} e^{-2\mu_{all}\tau_{win}} \]
+\pagebreak
+
+\end{document}
