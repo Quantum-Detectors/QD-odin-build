@@ -242,7 +242,8 @@ then
         # wget.
         git clone https://github.com/Quantum-Detectors/xspress-detector.git $xspress_det_dir
         cd $xspress_det_dir
-        git checkout 0.5.0+qd0.11
+        # Commit for parallel mode testing
+        git checkout 3380324765c5cf1f4c1efe48502d1987de872173
     fi
 
     # Build and install Xspress detector
